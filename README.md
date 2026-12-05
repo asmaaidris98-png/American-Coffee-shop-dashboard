@@ -1,7 +1,7 @@
 American-Coffee-shop-dashboard
-☕ American Coffee Shop Sales Dashboard | Power BI
+# ☕ American Coffee Shop Sales Dashboard | Power BI
 
-📊 Project Overview
+## 📊 Project Overview
 
 This project involved transforming a messy point-of-sale dataset into an interactive sales dashboard for a fictional multi-location coffee shop chain, American Coffee Shop.
 
@@ -9,7 +9,7 @@ Using Microsoft Power BI, I cleaned and transformed the raw dataset, created cal
 
 The goal was to turn raw sales data into meaningful business insights through data visualization and reporting.
 
-🎯 Project Objectives
+## 🎯 Project Objectives
 
 - Clean and transform raw sales data using Power Query.
 - Remove duplicate records and columns.
@@ -19,11 +19,11 @@ The goal was to turn raw sales data into meaningful business insights through da
 - Develop an interactive dashboard with KPIs, charts, and slicers.
 - Identify sales trends and patterns to support business decision-making.
 
-🛠️ Tools & Technologies
+## 🛠️ Tools & Technologies
 
-- Microsoft Power BI– Data modeling, visualization, and dashboard development.
-- Power Query – Data cleaning and transformation.
-- DAX (Data Analysis Expressions)– Calculated columns and measures.
+- **Microsoft Power BI** – Data modeling, visualization, and dashboard development.
+- **Power Query** – Data cleaning and transformation.
+- **DAX (Data Analysis Expressions)** – Calculated columns and measures.
 
 ## 🧹 Data Cleaning & Transformation
 
