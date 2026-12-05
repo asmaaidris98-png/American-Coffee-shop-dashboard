@@ -155,7 +155,7 @@ These findings demonstrate how sales data can help identify high-performing prod
 
 ## 📚 Learning Outcomes
 
-Through this lab, I gained hands-on experience with:
+Through this project, I gained hands-on experience with:
 
 - Data cleaning and transformation using Power Query.
 - Creating calculated columns and measures with DAX.
